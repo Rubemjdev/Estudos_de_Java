@@ -1,0 +1,1 @@
+## Cie um algoritmo que leia o nome de um aluno e as notas das três primeiras provas que ele obteve no semestre, com pesos 2, 3 e 5. No final, deve-se informar o nome do aluno e a sua média ponderada.
